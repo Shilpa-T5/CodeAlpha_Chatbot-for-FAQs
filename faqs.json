@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "category": "Getting Started",
+    "question": "What is Driftloom?",
+    "answer": "Driftloom is a cloud file-sync and backup tool that keeps folders on your computer, phone, and the web automatically up to date. You install the desktop or mobile app, pick the folders you want synced, and Driftloom mirrors every change across all your devices.",
+    "keywords": [
+      "definition",
+      "overview",
+      "explain"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Getting Started",
+    "question": "How do I create a Driftloom account?",
+    "answer": "Go to driftloom.com/signup, enter your email and a password, and confirm your address through the verification email we send you. You can also sign up with a Google or Microsoft account in one click.",
+    "keywords": [
+      "sign up",
+      "register",
+      "new account"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Getting Started",
+    "question": "Which operating systems does Driftloom support?",
+    "answer": "Driftloom runs on Windows 10/11, macOS 12 and later, and most modern Linux distributions via the .deb or .AppImage builds. Mobile apps are available for iOS 15+ and Android 9+.",
+    "keywords": [
+      "windows",
+      "mac",
+      "linux",
+      "ios",
+      "android",
+      "compatibility"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Getting Started",
+    "question": "How do I install the desktop app?",
+    "answer": "Download the installer for your operating system from driftloom.com/download, run it, and sign in with your account. The setup wizard will ask you to choose a sync folder before it starts syncing.",
+    "keywords": [
+      "setup",
+      "download",
+      "installer"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Sync & Devices",
+    "question": "How does syncing work in Driftloom?",
+    "answer": "Driftloom watches your chosen folders for changes and uploads any new, edited, or deleted files to the cloud within seconds. Every other device signed into your account then downloads that same change, so all your folders stay identical.",
+    "keywords": [
+      "how syncing works",
+      "real time update"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Sync & Devices",
+    "question": "Why is my sync stuck or slow?",
+    "answer": "Slow syncing is usually caused by a weak internet connection, a very large file in the queue, or antivirus software scanning every file change. Try pausing and resuming sync from the tray icon, or check Settings > Network to confirm bandwidth limits aren't set too low.",
+    "keywords": [
+      "stuck",
+      "frozen",
+      "not syncing",
+      "slow connection"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Sync & Devices",
+    "question": "Can I limit the bandwidth Driftloom uses?",
+    "answer": "Yes. Open the desktop app, go to Settings > Network, and set separate upload and download speed limits in megabits per second. Leave the field at zero to use all available bandwidth.",
+    "keywords": [
+      "throttle",
+      "speed limit",
+      "data usage"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Sync & Devices",
+    "question": "How many devices can I sync at once?",
+    "answer": "Free accounts can link up to 2 devices. Plus accounts allow 5 devices, and Team accounts allow unlimited devices for every member on the plan.",
+    "keywords": [
+      "device limit",
+      "multiple computers",
+      "link device"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Sync & Devices",
+    "question": "Can I selectively sync only some folders?",
+    "answer": "Yes. In the desktop app, click the Driftloom tray icon, choose Preferences > Selective Sync, and untick any folders you don't want downloaded to that particular device. Untouched folders remain safely stored in the cloud.",
+    "keywords": [
+      "selective sync",
+      "choose folders",
+      "exclude folder"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Files & Storage",
+    "question": "How much storage do I get?",
+    "answer": "Free accounts include 5 GB of storage. The Plus plan includes 500 GB, and Team plans start at 2 TB shared across all members, with extra storage available as an add-on.",
+    "keywords": [
+      "storage limit",
+      "space",
+      "quota",
+      "gb"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Files & Storage",
+    "question": "How do I restore a deleted file?",
+    "answer": "Open driftloom.com, click Trash in the sidebar, find the file, and select Restore. Deleted files stay recoverable for 30 days on Free and Plus plans, and 180 days on Team plans.",
+    "keywords": [
+      "undo delete",
+      "recycle bin",
+      "trash",
+      "recover file"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Files & Storage",
+    "question": "Does Driftloom keep older versions of my files?",
+    "answer": "Yes. Driftloom keeps a version history for every file so you can roll back to an earlier edit. Right-click any file on the web app and choose Version History to preview or restore a past version.",
+    "keywords": [
+      "undo",
+      "version history",
+      "previous version",
+      "rollback"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Files & Storage",
+    "question": "Is there a limit on individual file size?",
+    "answer": "Free and Plus accounts can upload files up to 50 GB each. Team accounts can upload files up to 200 GB each.",
+    "keywords": [
+      "max file size",
+      "upload limit",
+      "large file"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Sharing & Collaboration",
+    "question": "How do I share a file or folder with someone?",
+    "answer": "Right-click the file or folder in the desktop app, web app, or mobile app and choose Share. You can invite people by email with view or edit permissions, or generate a public link anyone can open.",
+    "keywords": [
+      "share link",
+      "invite",
+      "send file",
+      "collaborate"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "Sharing & Collaboration",
+    "question": "Can I password-protect a shared link?",
+    "answer": "Yes, on Plus and Team plans. When creating a share link, click Link Settings and toggle on Require Password, then set an expiry date if you want the link to stop working automatically.",
+    "keywords": [
+      "protect link",
+      "secure share",
+      "expire link"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "Sharing & Collaboration",
+    "question": "Can multiple people edit the same document at once?",
+    "answer": "Driftloom Docs, our built-in document editor, supports real-time co-editing with live cursors for up to 25 people. For other file types, Driftloom locks the file briefly while someone is actively editing to prevent conflicting versions.",
+    "keywords": [
+      "co-editing",
+      "real time collaboration",
+      "same time edit"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "Security & Privacy",
+    "question": "Is my data encrypted?",
+    "answer": "All files are encrypted with AES-256 while stored on our servers and with TLS 1.3 while in transit between your device and Driftloom. Team plans also offer optional end-to-end encrypted vaults that even Driftloom staff cannot read.",
+    "keywords": [
+      "encryption",
+      "secure",
+      "safe",
+      "aes"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "Security & Privacy",
+    "question": "Does Driftloom support two-factor authentication?",
+    "answer": "Yes. Go to Settings > Security > Two-Factor Authentication and enable it using an authenticator app or SMS codes. We strongly recommend turning this on for every account.",
+    "keywords": [
+      "2fa",
+      "two factor",
+      "mfa",
+      "extra security"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "Security & Privacy",
+    "question": "Who can see my files?",
+    "answer": "Only you and anyone you explicitly invite can see your files. Driftloom employees do not access customer files except in rare, audited cases required to investigate abuse reports or comply with a valid legal request.",
+    "keywords": [
+      "privacy",
+      "who can view",
+      "staff access"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "Account & Billing",
+    "question": "What plans does Driftloom offer?",
+    "answer": "Driftloom offers a Free plan with 5 GB storage, a Plus plan at $9.99 per month with 500 GB, and a Team plan at $14.99 per user per month with 2 TB shared storage and admin controls.",
+    "keywords": [
+      "pricing",
+      "cost",
+      "free plan",
+      "plus plan",
+      "team plan"
+    ]
+  },
+  {
+    "id": 21,
+    "category": "Account & Billing",
+    "question": "How do I upgrade or downgrade my plan?",
+    "answer": "Go to driftloom.com/account/billing and click Change Plan. Upgrades take effect immediately and are billed on a prorated basis; downgrades take effect at the end of your current billing cycle.",
+    "keywords": [
+      "change plan",
+      "upgrade",
+      "downgrade"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "Account & Billing",
+    "question": "How do I cancel my subscription?",
+    "answer": "Go to driftloom.com/account/billing, click Cancel Subscription, and confirm. You'll keep paid features until the end of the period you already paid for, after which your account reverts to the Free plan.",
+    "keywords": [
+      "cancel subscription",
+      "unsubscribe",
+      "stop billing"
+    ]
+  },
+  {
+    "id": 23,
+    "category": "Account & Billing",
+    "question": "Can I get a refund?",
+    "answer": "Annual plans are eligible for a full refund within 14 days of purchase. Monthly plans are not refundable but you can cancel at any time to stop future charges. Contact support@driftloom.com to request a refund.",
+    "keywords": [
+      "refund",
+      "money back",
+      "reimbursement"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "Account & Billing",
+    "question": "How do I change the email address on my account?",
+    "answer": "Go to Settings > Account > Email, enter the new address, and confirm it through the verification link we send. Your files and sync history stay exactly the same after the change.",
+    "keywords": [
+      "change email",
+      "update email"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "Account & Billing",
+    "question": "I forgot my password. How do I reset it?",
+    "answer": "Click Forgot Password on the sign-in screen, enter your account email, and follow the reset link we send you. The link expires after 60 minutes for security.",
+    "keywords": [
+      "forgot password",
+      "reset password",
+      "locked out"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "Mobile App",
+    "question": "Does the mobile app back up my photos automatically?",
+    "answer": "Yes. Open the Driftloom mobile app, go to Settings > Camera Backup, and turn it on. New photos and videos will upload in the background whenever the app has network access, with an option to restrict uploads to Wi-Fi only.",
+    "keywords": [
+      "camera roll",
+      "photo backup",
+      "auto upload photos"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "Mobile App",
+    "question": "Can I access files offline on my phone?",
+    "answer": "Yes. Tap the three-dot menu next to any file in the mobile app and select Make Available Offline. The file downloads to your device and stays accessible even without an internet connection.",
+    "keywords": [
+      "offline access",
+      "no internet",
+      "download for offline"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "Integrations",
+    "question": "Does Driftloom integrate with Slack or Microsoft Teams?",
+    "answer": "Yes. Install the Driftloom app from the Slack App Directory or Microsoft Teams App Store to get file-change notifications and share links directly inside your channels.",
+    "keywords": [
+      "slack",
+      "microsoft teams",
+      "chat integration"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "Integrations",
+    "question": "Is there an API for developers?",
+    "answer": "Yes. The Driftloom API lets you upload, download, list, and share files programmatically. Generate an API key at driftloom.com/developers and check the documentation for SDKs in Python, JavaScript, and Go.",
+    "keywords": [
+      "developer api",
+      "sdk",
+      "automation"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "Support",
+    "question": "How do I contact Driftloom support?",
+    "answer": "Email support@driftloom.com or use the chat bubble at driftloom.com/help. Plus and Team customers also get priority email support with a guaranteed response within 24 hours.",
+    "keywords": [
+      "contact support",
+      "help desk",
+      "customer service"
+    ]
+  }
+]
